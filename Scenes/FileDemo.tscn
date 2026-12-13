@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b2cwc4ebb2t4u"]
+
+[ext_resource type="Script" uid="uid://cgasb3ohixywc" path="res://Scripts/FileDemo.cs" id="1_q524x"]
+[ext_resource type="Script" uid="uid://b0btu8b0lwq7c" path="res://Scripts/SaveManager.cs" id="2_6v0de"]
+[ext_resource type="Script" uid="uid://h3kgscbvx2uk" path="res://Scripts/PlayerProfile.cs" id="3_45bog"]
+
+[node name="FileDemo" type="Node" unique_id=826304670]
+script = ExtResource("1_q524x")
+
+[node name="SaveManager" type="Node" parent="." unique_id=1384099600]
+script = ExtResource("2_6v0de")
+
+[node name="FileDemo" type="Node" parent="." unique_id=1684175920]
+script = ExtResource("1_q524x")
+
+[node name="PlayerProfile" type="Node" parent="." unique_id=1680335630]
+script = ExtResource("3_45bog")
