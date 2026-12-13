@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="ProceduralMaze"
-run/main_scene="uid://cjrb4bwfjsaxo"
+run/main_scene="uid://buyh3eplv0gcc"
 config/features=PackedStringArray("4.7", "C#", "GL Compatibility")
 config/icon="res://icon.svg"
 
