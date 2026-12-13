@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cjrb4bwfjsaxo"]
+
+[ext_resource type="Script" uid="uid://b3aefxb2g5q4d" path="res://Scripts/MazeDemo.cs" id="1_yn74d"]
+[ext_resource type="Script" uid="uid://d0r5ovphvjjrm" path="res://Scripts/Player.cs" id="2_ukdtt"]
+
+[node name="MazeDemo" type="Node2D" unique_id=544953528]
+script = ExtResource("1_yn74d")
+
+[node name="MazeContainer" type="Node2D" parent="." unique_id=991641929]
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=2057137883]
+script = ExtResource("2_ukdtt")
